@@ -1,0 +1,178 @@
+{
+ "updated": "2026-12-09T00:28+07:00",
+ "errors": [],
+ "items": [
+  {
+   "id": "ฝุ่น PM2.5:2026-12-09T00:00",
+   "category": "ฝุ่น PM2.5",
+   "title": "ฝุ่น PM2.5 สูงสุด เวลา 00:00 น. ต.ในเมือง อ.เมือง, ร้อยเอ็ด",
+   "summary": "ค่าฝุ่น PM2.5 จากสถานีตรวจวัด เวลา 00:00 น. สูงสุด 5 จุด หน่วยไมโครกรัมต่อลูกบาศก์เมตร: ต.ในเมือง อ.เมือง, ร้อยเอ็ด ค่า 75.1; ต.เสม็ด อ.เมือง, บุรีรัมย์ ค่า 51.8; ต.ในเมือง อ.เมือง, พิษณุโลก ค่า 49.6; ต.หน้าพระลาน อ.เฉลิมพระเกียรติ, สระบุรี ค่า 48; ต.ในเมือง อ.เมือง, ยโสธร ค่า 46.3",
+   "source": "กรมควบคุมมลพิษ",
+   "url": "http://air4thai.pcd.go.th/webV3/",
+   "published": "2026-12-09T00:00+07:00"
+  },
+  {
+   "id": "พยากรณ์อากาศ:1",
+   "category": "พยากรณ์อากาศ",
+   "title": "พยากรณ์อากาศ ภาคเหนือ วันที่ 08/12/2026",
+   "summary": "วันที่ 08/12/2026 ตั้งแต่เวลา 22:21 น. วันที่ - 22:21 น. วันพรุ่งนี้ Cool to cold with morning fog. Minimum temperature 14-20 °C. Maximum temperature 32-36 °C. Cold to very cold on mountaintops: minimum temperature 6-14 °C. Westerly winds 10-15 km./hr. คาดหมายอุณหภูมิ(° C) เชียงราย สูงสุด 32 ต่ำสุด 16 เชียงใหม่ สูงสุด 33 ต่ำสุด 18 สุโขทัย สูงสุด 34 ต่ำสุด 21 ลำปาง สูงสุด 33 ต่ำสุด 17",
+   "source": "กรมอุตุนิยมวิทยา",
+   "url": "http://www.tmd.go.th/api/xml/region-daily-forecast?regionid=1",
+   "published": "2026-12-08T22:21+07:00"
+  },
+  {
+   "id": "พยากรณ์อากาศ:2",
+   "category": "พยากรณ์อากาศ",
+   "title": "พยากรณ์อากาศ ภาคตะวันออกเฉียงเหนือ วันที่ 08/12/2026",
+   "summary": "วันที่ 08/12/2026 ตั้งแต่เวลา 22:21 น. วันที่ - 22:21 น. วันพรุ่งนี้ Morning cool with light fog. Isolated thundershowers with gust wind mostly in Nakhon Phanom, Mukdahan, Yasothon, Nakhon Ratchasima, Amnat Charoen, Buri Ram, Surin, Si Sa Ket, and Ubon Ratchathani. Minimum temperature 17-23 °C. Maximum temperature 34-36 °C. Cool to cold on mountaintops: minimum temperature 11-16 °C. Easterly winds 10-15 km./hr. คาดหมายอุณหภูมิ(° C) เลย สูงสุด 35 ต่ำสุด 17 อุบลราชธานี สูงสุด 33 ต่ำสุด 24 นครราชสีมา สูงสุด 31 ต่ำสุด 23 นครพนม สูงสุด 35 ต่ำสุด 20",
+   "source": "กรมอุตุนิยมวิทยา",
+   "url": "http://www.tmd.go.th/api/xml/region-daily-forecast?regionid=2",
+   "published": "2026-12-08T22:21+07:00"
+  },
+  {
+   "id": "พยากรณ์อากาศ:3",
+   "category": "พยากรณ์อากาศ",
+   "title": "พยากรณ์อากาศ ภาคกลาง วันที่ 08/12/2026",
+   "summary": "วันที่ 08/12/2026 ตั้งแต่เวลา 22:21 น. วันที่ - 22:21 น. วันพรุ่งนี้ Partly cloudy. Isolated thundershowers with gust wind mostly in Lop Buri and Saraburi. Minimum temperature 22-24 °C. Maximum temperature 36-37 °C. Souteasterly winds 10-15 km./hr. คาดหมายอุณหภูมิ(° C) กาญจนบุรี สูงสุด 37 ต่ำสุด 22 นครสวรรค์ สูงสุด 37 ต่ำสุด 21 ลพบุรี สูงสุด 37 ต่ำสุด 23 สมุทรสาคร สูงสุด 35 ต่ำสุด 23",
+   "source": "กรมอุตุนิยมวิทยา",
+   "url": "http://www.tmd.go.th/api/xml/region-daily-forecast?regionid=3",
+   "published": "2026-12-08T22:21+07:00"
+  },
+  {
+   "id": "พยากรณ์อากาศ:4",
+   "category": "พยากรณ์อากาศ",
+   "title": "พยากรณ์อากาศ ภาคตะวันออก วันที่ 08/12/2026",
+   "summary": "วันที่ 08/12/2026 ตั้งแต่เวลา 22:21 น. วันที่ - 22:21 น. วันพรุ่งนี้ Cloudy. Isolated thundershowers with gust wind mostly in Nakhon Nayok, Prachin Buri, Sa Kaeo, Chachoengsao, Chon Buri, Rayong, Chanthaburi, and Trat. Minimum temperature 23-26 °C. Maximum temperature 32-36 °C. Southeasterly winds 15-30 km./hr. Wave below 1 meter and about 1 meter offshore. คาดหมายอุณหภูมิ(° C) ปราจีนบุรี สูงสุด 35 ต่ำสุด 24 ตราด สูงสุด 30 ต่ำสุด 25 จันทบุรี สูงสุด 33 ต่ำสุด 24 พัทยา สูงสุด 36 ต่ำสุด 27",
+   "source": "กรมอุตุนิยมวิทยา",
+   "url": "http://www.tmd.go.th/api/xml/region-daily-forecast?regionid=4",
+   "published": "2026-12-08T22:21+07:00"
+  },
+  {
+   "id": "พยากรณ์อากาศ:5",
+   "category": "พยากรณ์อากาศ",
+   "title": "พยากรณ์อากาศ ภาคใต้ (ฝั่งตะวันออก) วันที่ 08/12/2026",
+   "summary": "วันที่ 08/12/2026 ตั้งแต่เวลา 22:21 น. วันที่ - 22:21 น. วันพรุ่งนี้ Isolated thundershowers mostly in Nakhon Si Thammarat, Songkhla, Pattani, Yala, and Narathiwat. Minimum temperature 22-25 °C. Maximum temperature 32-35 °C. Southeasterly winds 15-30 km./hr. Wave height about 1 meter and above 2 meters in thundershowers. คาดหมายอุณหภูมิ(° C) ชุมพร สูงสุด 33 ต่ำสุด 24 นครศรีธรรมราช สูงสุด 34 ต่ำสุด 24 สุราษฎร์ธานี สูงสุด 34 ต่ำสุด 23 สงขลา สูงสุด 33 ต่ำสุด 25",
+   "source": "กรมอุตุนิยมวิทยา",
+   "url": "http://www.tmd.go.th/api/xml/region-daily-forecast?regionid=5",
+   "published": "2026-12-08T22:21+07:00"
+  },
+  {
+   "id": "พยากรณ์อากาศ:6",
+   "category": "พยากรณ์อากาศ",
+   "title": "พยากรณ์อากาศ ภาคใต้ (ฝั่งตะวันตก) วันที่ 08/12/2026",
+   "summary": "วันที่ 08/12/2026 ตั้งแต่เวลา 22:21 น. วันที่ - 22:21 น. วันพรุ่งนี้ Isolated thundershowers mostly in Phang Nga, Phuket, Krabi, Trang, and Satun. Minimum temperature 23-25 °C. Maximum temperature 33-36 °C. Easterly winds 15-30 km./hr. Wave height about 1 meter and above 2 meters in thundershowers. คาดหมายอุณหภูมิ(° C) ระนอง สูงสุด 33 ต่ำสุด 24 ภูเก็ต สูงสุด 35 ต่ำสุด 25 พังงา สูงสุด 33 ต่ำสุด 25 สตูล สูงสุด 35 ต่ำสุด 26",
+   "source": "กรมอุตุนิยมวิทยา",
+   "url": "http://www.tmd.go.th/api/xml/region-daily-forecast?regionid=6",
+   "published": "2026-12-08T22:21+07:00"
+  },
+  {
+   "id": "พยากรณ์อากาศ:7",
+   "category": "พยากรณ์อากาศ",
+   "title": "พยากรณ์อากาศ กรุงเทพมหานครและปริมณฑล วันที่ 08/12/2026",
+   "summary": "วันที่ 08/12/2026 ตั้งแต่เวลา 22:21 น. วันที่ - 22:21 น. วันพรุ่งนี้ Cloudy. Isolated thundershowers with gust wind. Minimum temperature 25-26 °C. Maximum temperature 35-36 °C. Southeasterly winds 10-15 km./hr. คาดหมายอุณหภูมิ(° C) กรุงเทพมหานคร สูงสุด 37 ต่ำสุด 26 ปทุมธานี สูงสุด 37 ต่ำสุด 25 สมุทรปราการ สูงสุด 36 ต่ำสุด 25",
+   "source": "กรมอุตุนิยมวิทยา",
+   "url": "http://www.tmd.go.th/api/xml/region-daily-forecast?regionid=7",
+   "published": "2026-12-08T22:21+07:00"
+  },
+  {
+   "id": "ราคาอาหารสด:2026-12-08",
+   "category": "ราคาอาหารสด",
+   "title": "ผักบุ้งจีนราคาลง 10 บาทต่อกิโลกรัม ในหนึ่งสัปดาห์",
+   "summary": "ราคาขายปลีกจากกรมการค้าภายใน วันที่ 8/12/2569: ไข่ไก่ เบอร์ 2 4.50-4.70 บาทต่อฟอง; หมูเนื้อแดง สะโพก 145-155 บาทต่อกิโลกรัม; หมูสามชั้น 175-190 บาทต่อกิโลกรัม; ไก่สดทั้งตัว 75-80 บาทต่อตัว; กะหล่ำปลี 20-25 บาทต่อกิโลกรัม; ผักบุ้งจีน 25-30 บาทต่อกิโลกรัม; มะนาว เบอร์ 1-2 3-4 บาทต่อผล; พริกขี้หนูจินดา 40-60 บาทต่อกิโลกรัม; ผักชี 100-120 บาทต่อกิโลกรัม; ต้นหอม 80-90 บาทต่อกิโลกรัม. เทียบกับสัปดาห์ก่อน: ผักบุ้งจีน ลง 10 บาทต่อกิโลกรัม; ผักชี ลง 25 บาทต่อกิโลกรัม; มะนาว เบอร์ 1-2 ลง 0.75 บาทต่อผล; พริกขี้หนูจินดา ลง 7.50 บาทต่อกิโลกรัม; ต้นหอม ลง 10 บาทต่อกิโลกรัม",
+   "source": "กรมการค้าภายใน",
+   "url": "https://pricelist.dit.go.th/",
+   "published": "2026-12-08T18:00+07:00",
+   "checked": "2026-12-08T23:27+07:00"
+  },
+  {
+   "id": "แผ่นดินไหว:https://earthquake.tmd.go.th/inside-info.html?earthquake=17550",
+   "category": "แผ่นดินไหว",
+   "title": "แผ่นดินไหว ประเทศเมียนมา ขนาด 3.6 วันที่ 8 ธันวาคม 2569 เวลา 17:13 น. ตามเวลาประเทศไทย",
+   "summary": "2026-12-08 17:13:38 น. Lat. 21.150 , Long. 99.417 ขนาด 3.6",
+   "source": "กรมอุตุนิยมวิทยา",
+   "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17550",
+   "published": "2026-12-08T17:13+07:00"
+  },
+  {
+   "id": "ราคาทอง:2026-12-08T16:40:00:24",
+   "category": "ราคาทอง",
+   "title": "ราคาทองวันนี้ขึ้น 50 บาท ทองแท่งขายออกบาทละ 60,650 บาท",
+   "summary": "สมาคมค้าทองคำประกาศราคาทอง วันที่ 8/12/2569 เวลา 16:40 น. ครั้งที่ 24 ของวัน เทียบกับราคาปิดเมื่อวานขึ้น 50 บาท. ทองคำแท่ง 96.5% รับซื้อบาทละ 60,450 บาท ขายออกบาทละ 60,650 บาท. ทองรูปพรรณ 96.5% รับซื้อบาทละ 59,245.28 บาท ขายออกบาทละ 61,450 บาท. ราคาทองโลก 3780.0 ดอลลาร์ต่อออนซ์ ค่าเงิน 33.91 บาทต่อดอลลาร์",
+   "source": "สมาคมค้าทองคำ",
+   "url": "https://www.goldtraders.or.th/",
+   "published": "2026-12-08T16:40+07:00"
+  },
+  {
+   "id": "แผ่นดินไหว:https://earthquake.tmd.go.th/inside-info.html?earthquake=17549",
+   "category": "แผ่นดินไหว",
+   "title": "แผ่นดินไหว ตอนเหนือของหมู่เกาะสุมาตรา ประเทศอินโดนีเซีย ขนาด 4.0 วันที่ 8 ธันวาคม 2569 เวลา 08:18 น. ตามเวลาประเทศไทย",
+   "summary": "2026-12-08 08:18:14 น. Lat. 4.256 , Long. 97.272 ขนาด 4.0",
+   "source": "กรมอุตุนิยมวิทยา",
+   "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17549",
+   "published": "2026-12-08T08:18+07:00"
+  },
+  {
+   "id": "แผ่นดินไหว:https://earthquake.tmd.go.th/inside-info.html?earthquake=17548",
+   "category": "แผ่นดินไหว",
+   "title": "แผ่นดินไหว ประเทศเมียนมา ขนาด 3.4 วันที่ 8 ธันวาคม 2569 เวลา 04:43 น. ตามเวลาประเทศไทย",
+   "summary": "2026-12-08 04:43:54 น. Lat. 24.047 , Long. 96.039 ขนาด 3.4",
+   "source": "กรมอุตุนิยมวิทยา",
+   "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17548",
+   "published": "2026-12-08T04:43+07:00"
+  },
+  {
+   "id": "แผ่นดินไหว:https://earthquake.tmd.go.th/inside-info.html?earthquake=17545",
+   "category": "แผ่นดินไหว",
+   "title": "แผ่นดินไหว มณฑลยูนนาน, ประเทศจีน ขนาด 3.2 วันที่ 7 ธันวาคม 2569 เวลา 10:19 น. ตามเวลาประเทศไทย",
+   "summary": "2026-12-07 10:19:00 น. Lat. 21.999 , Long. 100.285 ขนาด 3.2",
+   "source": "กรมอุตุนิยมวิทยา",
+   "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17545",
+   "published": "2026-12-07T10:19+07:00"
+  },
+  {
+   "id": "แผ่นดินไหว:https://earthquake.tmd.go.th/inside-info.html?earthquake=17544",
+   "category": "แผ่นดินไหว",
+   "title": "แผ่นดินไหว ประเทศเมียนมา ขนาด 4.4 วันที่ 7 ธันวาคม 2569 เวลา 06:43 น. ตามเวลาประเทศไทย",
+   "summary": "2026-12-07 06:43:08 น. Lat. 18.367 , Long. 96.206 ขนาด 4.4",
+   "source": "กรมอุตุนิยมวิทยา",
+   "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17544",
+   "published": "2026-12-07T06:43+07:00"
+  },
+  {
+   "id": "แผ่นดินไหว:https://earthquake.tmd.go.th/inside-info.html?earthquake=17543",
+   "category": "แผ่นดินไหว",
+   "title": "แผ่นดินไหว ประเทศเมียนมา ขนาด 3.0 วันที่ 7 ธันวาคม 2569 เวลา 01:07 น. ตามเวลาประเทศไทย",
+   "summary": "2026-12-07 01:07:27 น. Lat. 21.368 , Long. 98.568 ขนาด 3.0",
+   "source": "กรมอุตุนิยมวิทยา",
+   "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17543",
+   "published": "2026-12-07T01:07+07:00"
+  },
+  {
+   "id": "แผ่นดินไหว:https://earthquake.tmd.go.th/inside-info.html?earthquake=17542",
+   "category": "แผ่นดินไหว",
+   "title": "แผ่นดินไหว ประเทศเมียนมา ขนาด 3.0 วันที่ 7 ธันวาคม 2569 เวลา 00:47 น. ตามเวลาประเทศไทย",
+   "summary": "2026-12-07 00:47:12 น. Lat. 18.450 , Long. 96.607 ขนาด 3.0",
+   "source": "กรมอุตุนิยมวิทยา",
+   "url": "https://earthquake.tmd.go.th/inside-info.html?earthquake=17542",
+   "published": "2026-12-07T00:47+07:00"
+  },
+  {
+   "id": "ราคาน้ำมัน:2026-12-02T20:00:3",
+   "category": "ราคาน้ำมัน",
+   "title": "น้ำมันขึ้นราคา แก๊สโซฮอล์ขึ้น 75 สตางค์",
+   "summary": "บางจากประกาศปรับราคาน้ำมันขายปลีก ราคามีผล ณ วันที่ 3 ธ.ค. 69 เวลา 05.00 น.: แก๊สโซฮอล์ E85 S EVO จาก 30.63 เป็น 31.38 บาท (ขึ้น 75 สตางค์); แก๊สโซฮอล์ 91 S EVO จาก 37.07 เป็น 37.82 บาท (ขึ้น 75 สตางค์); แก๊สโซฮอล์ 95 S EVO จาก 37.44 เป็น 38.19 บาท (ขึ้น 75 สตางค์). หมายเหตุ: ราคาขายปลีก กทม. ที่ยังไม่รวมภาษีบำรุงท้องถิ่น กทม.",
+   "source": "บางจาก",
+   "url": "https://www.bangchak.co.th/th/oilprice",
+   "published": "2026-12-02T20:00+07:00"
+  },
+  {
+   "id": "ผลสลากกินแบ่ง:2026-12-01",
+   "category": "ผลสลากกินแบ่ง",
+   "title": "ผลสลากกินแบ่งรัฐบาล งวด 1/12/2569 รางวัลที่ 1 272375",
+   "summary": "ผลสลากกินแบ่งรัฐบาล งวดวันที่ 1/12/2569: รางวัลที่ 1 272375; เลขหน้า 3 ตัว 866 276; เลขท้าย 3 ตัว 792 417; เลขท้าย 2 ตัว 83; รางวัลข้างเคียงรางวัลที่ 1 272374 272376. โปรดตรวจสอบกับสำนักงานสลากกินแบ่งรัฐบาลอีกครั้ง",
+   "source": "สำนักงานสลากกินแบ่งรัฐบาล",
+   "url": "https://www.glo.or.th/",
+   "published": "2026-12-01T16:00+07:00"
+  }
+ ]
+}
